@@ -5,8 +5,7 @@ name: SAST
   # You can choose any combination of triggers below, or keep all of them.
   # The triggers define at what moment the Semgrep scan needs to run.
   # Make sure to keep the option to run manually.
-on:
-  push:                   # Trigger on push events
+on:                  
   workflow_dispatch:      # Trigger manually via GitHub UI
   workflow_call:          # Triggered by other workflows
   pull_request:           # Trigger on pull requests
